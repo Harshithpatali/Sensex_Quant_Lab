@@ -1,5 +1,5 @@
 {
-  "created_at": "2026-12-08T02:55:09.224852+00:00",
+  "created_at": "2026-12-09T00:06:30.201114+00:00",
   "mode": "daily",
   "cv": {
     "type": "TimeSeriesSplit",
@@ -141,9 +141,9 @@
           "scaler": "MinMaxScaler()",
           "variance__threshold": 0.0
         },
-        "cv_best_MAE": 0.0058521695795627415,
+        "cv_best_MAE": 0.005852169579563045,
         "cv_fits": 10,
-        "search_seconds": 12.187995672225952,
+        "search_seconds": 32.334200620651245,
         "MAE": 0.0034037269891782173,
         "RMSE": 0.005575988831420386,
         "R2": -0.018675001144144998,
