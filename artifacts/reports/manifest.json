@@ -1,5 +1,5 @@
 {
-  "created_at": "2026-12-24T19:33:16.414018+00:00",
+  "created_at": "2026-12-25T19:22:59.043975+00:00",
   "mode": "daily",
   "cv": {
     "type": "TimeSeriesSplit",
@@ -7,8 +7,8 @@
     "gap": 1
   },
   "holdout_fraction": 0.15,
-  "rows_total": 7260,
-  "rows_train": 6171,
+  "rows_total": 7261,
+  "rows_train": 6172,
   "rows_test": 1089,
   "feature_count": 108,
   "features": [
@@ -141,13 +141,13 @@
           "scaler": "MinMaxScaler()",
           "variance__threshold": 0.0
         },
-        "cv_best_MAE": 0.005902152330665554,
+        "cv_best_MAE": 0.005893821594645485,
         "cv_fits": 10,
-        "search_seconds": 16.252840757369995,
-        "MAE": 0.003376657520000208,
-        "RMSE": 0.005549538511707864,
-        "R2": -0.02046986525325667,
-        "DirectionalAccuracy": 0.5987144168962351,
+        "search_seconds": 31.839111328125,
+        "MAE": 0.0033776045102512833,
+        "RMSE": 0.005549733287512793,
+        "R2": -0.020554280681729153,
+        "DirectionalAccuracy": 0.5996326905417815,
         "rank_by_MAE": 1.0
       }
     },
@@ -163,10 +163,10 @@
         "cv_best_MAE": NaN,
         "cv_fits": 1,
         "search_seconds": 0.0,
-        "MAE": 0.00598092362173864,
-        "RMSE": 0.008150511354291557,
-        "R2": -2.6593164065946695e-05,
-        "DirectionalAccuracy": 0.5289256198347108,
+        "MAE": 0.005985714215737242,
+        "RMSE": 0.00815482525331033,
+        "R2": -4.756132019823056e-05,
+        "DirectionalAccuracy": 0.5280073461891643,
         "rank_by_MAE": 1.0
       }
     }
